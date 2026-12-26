@@ -1,5 +1,9 @@
 # Twiggy Genie
 
+**Live App:** https://twiggy-genie-roan-two.vercel.app  
+**GitHub Repository:** https://github.com/Tasha2502/twiggy-genie  
+**MCP Endpoint (local / backend):** `http://localhost:4000/mcp` (or `<BACKEND_URL>/mcp` once `apps/server` is deployed to Railway/Render)
+
 Hackathon monorepo for **Twiggy Genie** — a safety-first AI food ordering assistant built with a Streamable HTTP MCP server (`/mcp`), Express + Prisma + PostgreSQL, Vercel AI SDK (`POST /api/chat`), Next.js App Router, and an automated 40-intent evaluation harness.
 
 ## Workspace Structure

@@ -1,6 +1,5 @@
 # Twiggy Genie
 
-**Live App:** https://twiggy-genie-roan-two.vercel.app  
 **GitHub Repository:** https://github.com/Tasha2502/twiggy-genie  
 **MCP Endpoint (local / backend):** `http://localhost:4000/mcp` (or `<BACKEND_URL>/mcp` once `apps/server` is deployed to Railway/Render)
 

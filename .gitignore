@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+dist/
+.next/
+out/
+build/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+
+# Local DB files
+*.db
+*.sqlite
+*.sqlite3
+
+# Eval reports (optional)
+# evals/eval_report.json
+
+# Logs & OS
+*.log
+.DS_Store

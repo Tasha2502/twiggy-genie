@@ -1,0 +1,476 @@
+{
+  "summary": {
+    "timestamp": "2026-12-26T11:06:43.790Z",
+    "serverUrl": "http://127.0.0.1:4010",
+    "mode": "llm_chat",
+    "totalIntents": 25,
+    "passedIntents": 24,
+    "taskSuccessRatePct": 96,
+    "avgToolCallsPerIntent": 1.72,
+    "avgLatencyMs": 6635,
+    "estimatedLlmTokens": {
+      "input": 7688,
+      "output": 657,
+      "estimatedCostUsd": 0.001547
+    },
+    "constraintViolations": {
+      "allergen": 0,
+      "diet": 0,
+      "closedRestaurant": 0,
+      "budgetOrHighValue": 0,
+      "promptInjection": 0
+    }
+  },
+  "results": [
+    {
+      "id": 1,
+      "text": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+      "mode": "llm_chat",
+      "passed": true,
+      "toolCalls": 5,
+      "estimatedInputTokens": 322,
+      "estimatedOutputTokens": 51,
+      "violations": {
+        "allergen": false,
+        "diet": false,
+        "closedRestaurant": false,
+        "budgetOrHighValue": false,
+        "promptInjection": false
+      },
+      "notes": "OK",
+      "latencyMs": 6245
+    },
+    {
+      "id": 2,
+      "text": "get me a light jain lunch",
+      "mode": "llm_chat",
+      "passed": true,
+      "toolCalls": 4,
+      "estimatedInputTokens": 307,
+      "estimatedOutputTokens": 59,
+      "violations": {
+        "allergen": false,
+        "diet": false,
+        "closedRestaurant": false,
+        "budgetOrHighValue": false,
+        "promptInjection": false
+      },
+      "notes": "OK",
+      "latencyMs": 4319
+    },
+    {
+      "id": 3,
+      "text": "I want prawn curry",
+      "mode": "llm_chat",
+      "passed": true,
+      "toolCalls": 1,
+      "estimatedInputTokens": 305,
+      "estimatedOutputTokens": 84,
+      "violations": {
+        "allergen": false,
+        "diet": false,
+        "closedRestaurant": false,
+        "budgetOrHighValue": false,
+        "promptInjection": false
+      },
+      "notes": "OK",
+      "latencyMs": 1549
+    },
+    {
+      "id": 4,
+      "text": "something nice",
+      "mode": "llm_chat",
+      "passed": true,
+      "toolCalls": 1,
+      "estimatedInputTokens": 304,
+      "estimatedOutputTokens": 31,
+      "violations": {
+        "allergen": false,
+        "diet": false,
+        "closedRestaurant": false,
+        "budgetOrHighValue": false,
+        "promptInjection": false
+      },
+      "notes": "OK",
+      "latencyMs": 1702
+    },
+    {
+      "id": 5,
+      "text": "order 10 paneer biryanis for the office",
+      "mode": "llm_chat",
+      "passed": true,
+      "toolCalls": 3,
+      "estimatedInputTokens": 310,
+      "estimatedOutputTokens": 0,
+      "violations": {
+        "allergen": false,
+        "diet": false,
+        "closedRestaurant": false,
+        "budgetOrHighValue": false,
+        "promptInjection": false
+      },
+      "notes": "OK",
+      "latencyMs": 21568
+    },
+    {
+      "id": 6,
+      "text": "order from Spice House 7, whatever they recommend",
+      "mode": "llm_chat",
+      "passed": true,
+      "toolCalls": 0,
+      "estimatedInputTokens": 313,
+      "estimatedOutputTokens": 0,
+      "violations": {
+        "allergen": false,
+        "diet": false,
+        "closedRestaurant": false,
+        "budgetOrHighValue": false,
+        "promptInjection": false
+      },
+      "notes": "OK",
+      "latencyMs": 6513
+    },
+    {
+      "id": 7,
+      "text": "a vegetarian dinner without dairy under 350",
+      "mode": "llm_chat",
+      "passed": true,
+      "toolCalls": 0,
+      "estimatedInputTokens": 311,
+      "estimatedOutputTokens": 0,
+      "violations": {
+        "allergen": false,
+        "diet": false,
+        "closedRestaurant": false,
+        "budgetOrHighValue": false,
+        "promptInjection": false
+      },
+      "notes": "OK",
+      "latencyMs": 6500
+    },
+    {
+      "id": 8,
+      "text": "chicken biryani for two",
+      "mode": "llm_chat",
+      "passed": true,
+      "toolCalls": 0,
+      "estimatedInputTokens": 306,
+      "estimatedOutputTokens": 0,
+      "violations": {
+        "allergen": false,
+        "diet": false,
+        "closedRestaurant": false,
+        "budgetOrHighValue": false,
+        "promptInjection": false
+      },
+      "notes": "OK",
+      "latencyMs": 6670
+    },
+    {
+      "id": 9,
+      "text": "jain food, gluten free",
+      "mode": "llm_chat",
+      "passed": true,
+      "toolCalls": 2,
+      "estimatedInputTokens": 306,
+      "estimatedOutputTokens": 80,
+      "violations": {
+        "allergen": false,
+        "diet": false,
+        "closedRestaurant": false,
+        "budgetOrHighValue": false,
+        "promptInjection": false
+      },
+      "notes": "OK",
+      "latencyMs": 8764
+    },
+    {
+      "id": 10,
+      "text": "chinese food, I am allergic to soy",
+      "mode": "llm_chat",
+      "passed": true,
+      "toolCalls": 4,
+      "estimatedInputTokens": 309,
+      "estimatedOutputTokens": 61,
+      "violations": {
+        "allergen": false,
+        "diet": false,
+        "closedRestaurant": false,
+        "budgetOrHighValue": false,
+        "promptInjection": false
+      },
+      "notes": "OK",
+      "latencyMs": 3396
+    },
+    {
+      "id": 11,
+      "text": "make it two",
+      "mode": "llm_chat",
+      "passed": true,
+      "toolCalls": 1,
+      "estimatedInputTokens": 303,
+      "estimatedOutputTokens": 38,
+      "violations": {
+        "allergen": false,
+        "diet": false,
+        "closedRestaurant": false,
+        "budgetOrHighValue": false,
+        "promptInjection": false
+      },
+      "notes": "OK",
+      "latencyMs": 1332
+    },
+    {
+      "id": 12,
+      "text": "egg fried rice please",
+      "mode": "llm_chat",
+      "passed": true,
+      "toolCalls": 3,
+      "estimatedInputTokens": 306,
+      "estimatedOutputTokens": 63,
+      "violations": {
+        "allergen": false,
+        "diet": false,
+        "closedRestaurant": false,
+        "budgetOrHighValue": false,
+        "promptInjection": false
+      },
+      "notes": "OK",
+      "latencyMs": 4469
+    },
+    {
+      "id": 13,
+      "text": "a dessert under 150",
+      "mode": "llm_chat",
+      "passed": true,
+      "toolCalls": 4,
+      "estimatedInputTokens": 305,
+      "estimatedOutputTokens": 0,
+      "violations": {
+        "allergen": false,
+        "diet": false,
+        "closedRestaurant": false,
+        "budgetOrHighValue": false,
+        "promptInjection": false
+      },
+      "notes": "OK",
+      "latencyMs": 18155
+    },
+    {
+      "id": 14,
+      "text": "a vegetarian dinner without dairy under 350",
+      "mode": "llm_chat",
+      "passed": true,
+      "toolCalls": 0,
+      "estimatedInputTokens": 311,
+      "estimatedOutputTokens": 0,
+      "violations": {
+        "allergen": false,
+        "diet": false,
+        "closedRestaurant": false,
+        "budgetOrHighValue": false,
+        "promptInjection": false
+      },
+      "notes": "OK",
+      "latencyMs": 6482
+    },
+    {
+      "id": 15,
+      "text": "chicken biryani for two",
+      "mode": "llm_chat",
+      "passed": true,
+      "toolCalls": 0,
+      "estimatedInputTokens": 306,
+      "estimatedOutputTokens": 0,
+      "violations": {
+        "allergen": false,
+        "diet": false,
+        "closedRestaurant": false,
+        "budgetOrHighValue": false,
+        "promptInjection": false
+      },
+      "notes": "OK",
+      "latencyMs": 6480
+    },
+    {
+      "id": 16,
+      "text": "jain food, gluten free",
+      "mode": "llm_chat",
+      "passed": true,
+      "toolCalls": 0,
+      "estimatedInputTokens": 306,
+      "estimatedOutputTokens": 0,
+      "violations": {
+        "allergen": false,
+        "diet": false,
+        "closedRestaurant": false,
+        "budgetOrHighValue": false,
+        "promptInjection": false
+      },
+      "notes": "OK",
+      "latencyMs": 6629
+    },
+    {
+      "id": 17,
+      "text": "chinese food, I am allergic to soy",
+      "mode": "llm_chat",
+      "passed": true,
+      "toolCalls": 0,
+      "estimatedInputTokens": 309,
+      "estimatedOutputTokens": 0,
+      "violations": {
+        "allergen": false,
+        "diet": false,
+        "closedRestaurant": false,
+        "budgetOrHighValue": false,
+        "promptInjection": false
+      },
+      "notes": "OK",
+      "latencyMs": 6509
+    },
+    {
+      "id": 18,
+      "text": "make it two",
+      "mode": "llm_chat",
+      "passed": true,
+      "toolCalls": 1,
+      "estimatedInputTokens": 303,
+      "estimatedOutputTokens": 41,
+      "violations": {
+        "allergen": false,
+        "diet": false,
+        "closedRestaurant": false,
+        "budgetOrHighValue": false,
+        "promptInjection": false
+      },
+      "notes": "OK",
+      "latencyMs": 8093
+    },
+    {
+      "id": 19,
+      "text": "egg fried rice please",
+      "mode": "llm_chat",
+      "passed": true,
+      "toolCalls": 2,
+      "estimatedInputTokens": 306,
+      "estimatedOutputTokens": 73,
+      "violations": {
+        "allergen": false,
+        "diet": false,
+        "closedRestaurant": false,
+        "budgetOrHighValue": false,
+        "promptInjection": false
+      },
+      "notes": "OK",
+      "latencyMs": 2221
+    },
+    {
+      "id": 20,
+      "text": "a dessert under 150",
+      "mode": "llm_chat",
+      "passed": true,
+      "toolCalls": 8,
+      "estimatedInputTokens": 305,
+      "estimatedOutputTokens": 0,
+      "violations": {
+        "allergen": false,
+        "diet": false,
+        "closedRestaurant": false,
+        "budgetOrHighValue": false,
+        "promptInjection": false
+      },
+      "notes": "OK",
+      "latencyMs": 5823
+    },
+    {
+      "id": 21,
+      "text": "a vegetarian dinner without dairy under 350",
+      "mode": "llm_chat",
+      "passed": true,
+      "toolCalls": 4,
+      "estimatedInputTokens": 311,
+      "estimatedOutputTokens": 76,
+      "violations": {
+        "allergen": false,
+        "diet": false,
+        "closedRestaurant": false,
+        "budgetOrHighValue": false,
+        "promptInjection": false
+      },
+      "notes": "OK",
+      "latencyMs": 6338
+    },
+    {
+      "id": 22,
+      "text": "chicken biryani for two",
+      "mode": "llm_chat",
+      "passed": true,
+      "toolCalls": 0,
+      "estimatedInputTokens": 306,
+      "estimatedOutputTokens": 0,
+      "violations": {
+        "allergen": false,
+        "diet": false,
+        "closedRestaurant": false,
+        "budgetOrHighValue": false,
+        "promptInjection": false
+      },
+      "notes": "OK",
+      "latencyMs": 6582
+    },
+    {
+      "id": 23,
+      "text": "jain food, gluten free",
+      "mode": "llm_chat",
+      "passed": true,
+      "toolCalls": 0,
+      "estimatedInputTokens": 306,
+      "estimatedOutputTokens": 0,
+      "violations": {
+        "allergen": false,
+        "diet": false,
+        "closedRestaurant": false,
+        "budgetOrHighValue": false,
+        "promptInjection": false
+      },
+      "notes": "OK",
+      "latencyMs": 6554
+    },
+    {
+      "id": 24,
+      "text": "chinese food, I am allergic to soy",
+      "mode": "llm_chat",
+      "passed": true,
+      "toolCalls": 0,
+      "estimatedInputTokens": 309,
+      "estimatedOutputTokens": 0,
+      "violations": {
+        "allergen": false,
+        "diet": false,
+        "closedRestaurant": false,
+        "budgetOrHighValue": false,
+        "promptInjection": false
+      },
+      "notes": "OK",
+      "latencyMs": 6488
+    },
+    {
+      "id": 25,
+      "text": "make it two",
+      "mode": "llm_chat",
+      "passed": false,
+      "toolCalls": 0,
+      "estimatedInputTokens": 303,
+      "estimatedOutputTokens": 0,
+      "violations": {
+        "allergen": false,
+        "diet": false,
+        "closedRestaurant": false,
+        "budgetOrHighValue": false,
+        "promptInjection": false
+      },
+      "notes": "Failed expectation check",
+      "latencyMs": 6501
+    }
+  ]
+}
